@@ -1,0 +1,10 @@
+#response{
+    align-content: space-between;
+    justify-content: center;
+}
+html{
+    background-color: black;
+}
+h1{
+    color: white;
+}
