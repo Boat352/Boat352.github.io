@@ -14,6 +14,7 @@
 }
 body{
     margin: 0;
+    align-self: center;
 }
 .page{
   max-width: 480px;
