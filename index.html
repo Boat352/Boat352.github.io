@@ -7,20 +7,53 @@
   <title>ksss</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<header>
-  
-</header>
-<body>
-  <div class="bg"></div>
-  <main class="page">
-    <form id="response" action="https://script.google.com/macros/s/AKfycby4cO6ui3kmAG21i4N9DeIFRCwLonBAsp7XDcDQkInl271DFr0pPwOoumf4jMlCfcy0/exec" method="POST">
-      <input type="text" name="name" maxlength="100" required>
-      <input type="text" name="message" maxlength="1000" required>
-      <button type="submit">Send</button>
-    </form>
-  </main>
-</body>
 
-<script src="parallax.js"></script>
-<script src="script/form.js"></script>
+<body>
+  <nav class="ribbon">
+    <div class="row">
+      <img src="resource/placeholder_wedding_logo.webp" height="100%">
+      <label style="font-family: Verdana, Geneva, Tahoma, sans-serif;">KSSS</label>
+    </div>
+    <div class="row">
+      <a href="#timer" class="link">Countdown</a>
+      <a href="#about" class="link">History</a>
+      <a href="#form" class="link">Form</a>
+    </div>
+  </nav>
+  <div id="status"></div>
+
+  <main class="page">
+    <div class="bg"></div>
+
+    <section id="timer">
+      00:00:00
+    </section>
+
+    <section id="about">
+      <h1>How we came to be</h1>
+      <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur ullam laudantium consequatur, iste explicabo, illum, mollitia ex pariatur quae quibusdam id aut error officiis rerum minus repudiandae unde! Magnam, fugiat.</P>
+    </section>
+
+    <section id="form">
+      <form id="response" action="https://script.google.com/macros/s/AKfycby4cO6ui3kmAG21i4N9DeIFRCwLonBAsp7XDcDQkInl271DFr0pPwOoumf4jMlCfcy0/exec" method="POST">
+        <div class="title">Message for the spouse?</div>
+        <div class="content">
+          <input type="text" name="name" maxlength="100" style="width: 100%;" placeholder="Name (100)" required>
+          <textarea id="message" type="text" name="message" rows="4" placeholder="Message (1000)"></textarea>
+          <div style="font-weight: 500; width:100%; display: flex; justify-content: space-between; align-items: center;">
+            <button type="reset" class="button">
+              clear
+            </button>
+            <button type="submit" class="button" style="background-color: rgb(163, 254, 162);">
+              submit
+            </button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
