@@ -6,18 +6,25 @@ body{
   padding-left: 10vw;
   padding-right: 10vw;
   background-color: beige;
+  font-size: 3vw;
 }
 
+#form{
+  margin: 0 auto;
+  font-size: 18px;
+  height: 10em;
+  width: 50%;
+}
 #response{
+  width: 100%;
+  height: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   background-color: white;
-  height: 10em;
-  width: 50%;
-  font-size: 18px;
-  padding: 1em;
+  padding: 0.5em;
+  justify-content: space-between;
 }
 #message{
   width:100%;
@@ -46,7 +53,7 @@ body{
   height: fit-content;
   margin: 0 auto;
   padding: 0.25em;
-  font-size: 20vh;
+  font-size: 20vw;
   font-weight: 600;
   color: black;
   text-align: center;
@@ -59,10 +66,11 @@ body{
 }
 
 .ribbon{
-  margin: 0 auto;
   top: 0;
+  margin-left: -10vw;
   position: sticky;
   font-size: 20px;
+  width: 100vw;
   height: 2em;
   padding: 0.5em;
   display: flex;
@@ -117,6 +125,7 @@ body{
 }
 .row{
   width: fit-content;
+  height: 100%;
   display: flex;
   gap: 0.5em;
   height: 100%;
